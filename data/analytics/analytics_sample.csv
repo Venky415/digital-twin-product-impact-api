@@ -1,0 +1,16 @@
+user_id,event_name
+u1,app_open
+u1,signup_start
+u1,signup_complete
+
+u2,app_open
+u2,signup_start
+
+u3,app_open
+
+u4,app_open
+u4,signup_start
+u4,signup_complete
+
+u5,app_open
+u5,signup_start
